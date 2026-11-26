@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CozyShop_Room" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/cozy_olive</item>
+        <item name="colorPrimaryVariant">@color/cozy_olive_dark</item>
+        <item name="colorOnPrimary">@color/cozy_cream_light</item>
+        <item name="colorSecondary">@color/cozy_terracotta</item>
+        <item name="colorOnSecondary">@color/cozy_cream_light</item>
+        <item name="colorAccent">@color/cozy_terracotta</item>
+        <item name="android:windowBackground">@color/cozy_cream</item>
+        <item name="android:statusBarColor">@color/cozy_olive_dark</item>
+        <item name="fontFamily">@font/comfortaa</item>
+        <item name="android:fontFamily">@font/comfortaa</item>
+    </style>
+
+    <!-- Поля ввода в диалоге «Новый товар» -->
+    <style name="CozyInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/cozy_text</item>
+        <item name="android:textColorHint">@color/cozy_text_soft</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+</resources>

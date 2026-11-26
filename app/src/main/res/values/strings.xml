@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CozyShop_Room</string>
+    <string name="CategoryAndSearch">Категории и поиск</string>
+    <string name="Goods">Товар</string>
+
+    <!-- Тексты «Тёплой лавки» -->
+    <string name="cozy_title_line">Тёплая лавка</string>
+    <string name="cozy_subtitle">маленький магазинчик уюта</string>
+    <string name="cozy_categories">Категории</string>
+    <string name="cozy_all_products">Все товары</string>
+    <string name="cozy_empty">Здесь пока пусто…\nнажмите «+ Товар», чтобы добавить</string>
+
+    <!-- Боковая панель -->
+    <string name="search_label">Поиск</string>
+    <string name="search_hint">Найти товар…</string>
+
+    <!-- Диалог «Новый товар» -->
+    <string name="hint_name">Название</string>
+    <string name="hint_description">Пара слов о товаре</string>
+    <string name="hint_price">Цена, ₽</string>
+</resources>

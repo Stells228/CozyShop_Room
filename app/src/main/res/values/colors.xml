@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Палитра: олива, терракота, сливки -->
+    <color name="cozy_cream">#F3E6D3</color>
+    <color name="cozy_cream_light">#FBF4EA</color>
+    <color name="cozy_peach">#EFDCC4</color>
+    <color name="cozy_peach_pressed">#F2C9A8</color>
+    <color name="cozy_border">#E6D3BC</color>
+    <color name="cozy_olive_dark">#5F6B32</color>
+    <color name="cozy_olive">#7C8743</color>
+    <color name="cozy_terracotta">#C8622F</color>
+    <color name="cozy_orange">#E07A3F</color>
+    <color name="cozy_brown">#8B5A3C</color>
+    <color name="cozy_text">#3B2A20</color>
+    <color name="cozy_text_soft">#7A6352</color>
+
+    <!-- Боковая панель -->
+    <color name="cozy_drawer">#55602C</color>
+    <color name="cozy_drawer_item">#66733A</color>
+    <color name="cozy_drawer_item_pressed">#76844A</color>
+    <color name="cozy_drawer_label">#D6D3A8</color>
+</resources>
